@@ -61,6 +61,9 @@ export const CARE_SERVICES: ServiceItem[] = [
   },
 ];
 
+/** Valor da manutenção exibido no topo do site. Independente da tabela de pacotes. */
+export const MAINTENANCE_PRICE = 95;
+
 export const PACKAGES: PackageItem[] = [
   { name: 'Aplicação', price: 125 },
   { name: '1º manutenção', price: 62 },
